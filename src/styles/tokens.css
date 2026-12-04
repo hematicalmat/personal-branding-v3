@@ -1,0 +1,37 @@
+:root {
+  --bg-primary: #080808;
+  --bg-surface-1: #0b0b0b;
+  --bg-surface-2: #0d0d0d;
+  --bg-surface-3: #101010;
+  --bg-card-hover: #171717;
+  --bg-subtle: rgba(255, 255, 255, 0.025);
+
+  --border-subtle: rgba(255, 255, 255, 0.18);
+  --border-grid: #333333;
+
+  --text-primary: #ffffff;
+  --text-secondary: #cccccc;
+  --text-muted: #aaaaaa;
+  --text-dim: #888888;
+
+  --gold-label: #a69c83;
+  --gold-primary: #b5a98e;
+  --gold-subtitle: #c9ad78;
+  --gold-statement: #d5c49d;
+  --gold-gradient: linear-gradient(
+    105deg,
+    #a98b58 0%,
+    #dfc797 28%,
+    #f0dfb8 50%,
+    #b99b68 76%,
+    #e6d2a9 100%
+  );
+
+  --font-sans: Arial, sans-serif;
+  --font-serif: Georgia, serif;
+  --font-serif-light: 'Cormorant Garamond', Georgia, serif;
+  --font-script: 'Allura', Georgia, serif;
+
+  --ease-slide: cubic-bezier(0.65, 0, 0.35, 1);
+  --section-pad-y: clamp(80px, 10vw, 130px);
+}
