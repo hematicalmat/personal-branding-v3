@@ -5,6 +5,22 @@
   --bg-surface-3: #101010;
   --bg-card-hover: #171717;
   --bg-subtle: rgba(255, 255, 255, 0.025);
+  --bg-silver-wood:
+    linear-gradient(
+      180deg,
+      rgba(8, 8, 8, 0.19) 0%,
+      rgba(8, 8, 8, 0.1) 50%,
+      rgba(8, 8, 8, 0.19) 100%
+    ),
+    url('/images/tttt.jpeg') center / cover no-repeat;
+  --bg-silver-wood-deep:
+    linear-gradient(
+      180deg,
+      rgba(8, 8, 8, 0.19) 0%,
+      rgba(8, 8, 8, 0.1) 50%,
+      rgba(8, 8, 8, 0.19) 100%
+    ),
+    url('/images/tttt.jpeg') center / cover no-repeat;
 
   --border-subtle: rgba(255, 255, 255, 0.18);
   --border-grid: #333333;

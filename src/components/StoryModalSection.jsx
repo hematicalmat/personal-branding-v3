@@ -70,6 +70,10 @@ export function StoryModalSection({ id, data, variant = 'gradient' }) {
         ? 'intro-section--surface'
         : ''
 
+  const hasReadingCard = Boolean(
+    data.buttonLabel && data.modalParagraphs?.length
+  )
+
   return (
     <section
       id={id}
@@ -80,48 +84,76 @@ export function StoryModalSection({ id, data, variant = 'gradient' }) {
           {data.lead} {renderEmphasis()}
         </p>
 
-        <div className="intro-cta-wrap">
-          <span
-            className="intro-cta-arrow intro-cta-arrow--left"
-            aria-hidden="true"
-          >
-            <svg viewBox="0 0 24 24" width="18" height="18" fill="none">
-              <path
-                d="M 4 12 L 19 12 M 13 6 L 19 12 L 13 18"
-                stroke="currentColor"
-                strokeWidth="1.6"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              />
-            </svg>
-          </span>
+        {hasReadingCard && (
+          <div className="intro-cta-wrap">
+            <span
+              className="intro-cta-arrow intro-cta-arrow--left"
+              aria-hidden="true"
+            >
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none">
+                <path
+                  d="M 4 12 L 19 12 M 13 6 L 19 12 L 13 18"
+                  stroke="currentColor"
+                  strokeWidth="1.6"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                />
+              </svg>
+            </span>
 
-          <button
-            ref={triggerRef}
-            type="button"
-            className="intro-cta-btn"
-            onClick={() => setIsModalOpen(true)}
-            aria-haspopup="dialog"
-            aria-expanded={isModalOpen}
-          >
-            {data.buttonLabel}
-          </button>
+            <button
+              ref={triggerRef}
+              type="button"
+              className="intro-cta-btn"
+              onClick={() => setIsModalOpen(true)}
+              aria-haspopup="dialog"
+              aria-expanded={isModalOpen}
+            >
+              {data.buttonLabel}
+            </button>
 
-          <span
-            className="intro-cta-arrow intro-cta-arrow--right"
-            aria-hidden="true"
-          >
-            <svg viewBox="0 0 24 24" width="18" height="18" fill="none">
-              <path
-                d="M 20 12 L 5 12 M 11 6 L 5 12 L 11 18"
-                stroke="currentColor"
-                strokeWidth="1.6"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              />
-            </svg>
-          </span>
-        </div>
+            <span
+              className="intro-cta-arrow intro-cta-arrow--right"
+              aria-hidden="true"
+            >
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none">
+                <path
+                  d="M 20 12 L 5 12 M 11 6 L 5 12 L 11 18"
+                  stroke="currentColor"
+                  strokeWidth="1.6"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                />
+              </svg>
+            </span>
+          </div>
+        )}
+
+        {data.links?.length > 0 && (
+          <nav className="story-links" aria-label={data.modalTitle}>
+            {data.links.map((item) =>
+              item.href ? (
+                <a
+                  key={item.label}
+                  className="story-link shine-target"
+                  href={item.href}
+                  {...(item.external
+                    ? { target: '_blank', rel: 'noreferrer' }
+                    : {})}
+                >
+                  {item.label}
+                </a>
+              ) : (
+                <span
+                  key={item.label}
+                  className="story-link story-link--inactive shine-target"
+                >
+                  {item.label}
+                </span>
+              )
+            )}
+          </nav>
+        )}
 
         {data.gallery?.length > 0 && (
           <Carousel3D
@@ -131,7 +163,7 @@ export function StoryModalSection({ id, data, variant = 'gradient' }) {
         )}
       </div>
 
-      {isModalOpen && (
+      {hasReadingCard && isModalOpen && (
         <div
           className="intro-modal-backdrop"
           onClick={(event) => {
@@ -147,7 +179,7 @@ export function StoryModalSection({ id, data, variant = 'gradient' }) {
             aria-labelledby={modalTitleId}
           >
             <div className="intro-modal-header">
-              <h2 id={modalTitleId} className="intro-modal-title">
+              <h2 id={modalTitleId} className="intro-modal-title shine-target">
                 {data.modalTitle}
               </h2>
               <button
@@ -163,11 +195,15 @@ export function StoryModalSection({ id, data, variant = 'gradient' }) {
 
             <div className="intro-modal-body">
               {data.modalSubtitle && (
-                <h3 className="intro-modal-subtitle">{data.modalSubtitle}</h3>
+                <h3 className="intro-modal-subtitle shine-target">
+                  {data.modalSubtitle}
+                </h3>
               )}
 
               {data.modalParagraphs.map((item, index) => (
-                <p key={index}>{renderParagraph(item)}</p>
+                <p key={index} className="shine-target">
+                  {renderParagraph(item)}
+                </p>
               ))}
             </div>
           </div>

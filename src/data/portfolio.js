@@ -1,3 +1,14 @@
+// Letakkan gambar di public/images/ dan isi laluan imageSrc (contoh: '/images/feature-1.jpg')
+export const FEATURE_FRAME_DATA = {
+  imageSrc: '/images/wwwk.jpg',
+  alt: 'JaFeTh HuZaL',
+  // Masukkan biodata anda di sini apabila sedia
+  kicker: '',
+  heading: '',
+  summary: '',
+  details: [],
+}
+
 export const INTRO_DATA = {
   lead: 'Spiritual',
   emphasis: 'KING-MASTER',
@@ -147,6 +158,51 @@ export const PROJECTS_PORTFOLIO_DATA = {
   ],
 }
 
+export const CONTACT_DATA = {
+  lead: 'GET MY',
+  emphasis: 'CONTACT',
+  useStraightDash: false,
+  buttonLabel: null,
+  modalTitle: 'GET MY CONTACT',
+  modalSubtitle: null,
+  modalParagraphs: [],
+  // Kemas kini href bagi saluran yang belum diisi di sini
+  links: [
+    {
+      label: 'Email',
+      href: 'mailto:hematicalmat@gmail.com',
+      external: false,
+    },
+    {
+      label: 'Phone / WhatsApp',
+      href: 'https://wa.me/601112077962',
+      external: true,
+    },
+    {
+      label: 'LinkedIn',
+      href: 'https://www.linkedin.com/in/jafeth-huzalhawilla-ekal-7175b9296',
+      external: true,
+    },
+    {
+      label: 'GitHub',
+      href: 'https://github.com/hematicalmat',
+      external: true,
+    },
+    {
+      label: 'TikTok',
+      href: 'https://www.tiktok.com/@kopioosegera?is_from_webapp=1&sender_device=pc',
+      external: true,
+    },
+    { label: 'TradingView', href: '', external: true },
+    { label: 'Personal Website', href: '', external: true },
+    {
+      label: 'Instagram',
+      href: 'https://www.instagram.com/huzal_989/?hl=en',
+      external: true,
+    },
+  ],
+}
+
 export const HERO_DATA = {
   firstName: 'JaFeTh',
   lastName: 'HuZaL',
@@ -161,6 +217,10 @@ export const HERO_DATA = {
     {
       id: 'projects-portfolio',
       label: `${PROJECTS_PORTFOLIO_DATA.lead} ${PROJECTS_PORTFOLIO_DATA.emphasis}`,
+    },
+    {
+      id: 'contact',
+      label: `${CONTACT_DATA.lead} ${CONTACT_DATA.emphasis}`,
     },
   ],
   slides: [
@@ -267,27 +327,5 @@ export const HIGHLIGHTS_DATA = {
   languages: [
     { name: 'Malay', level: 'Fluent' },
     { name: 'English', level: 'Intermediate' },
-  ],
-}
-
-export const CONTACT_DATA = {
-  headingLead: "Let's",
-  headingEmphasis: 'connect.',
-  links: [
-    {
-      label: 'hematicalmat@gmail.com',
-      href: 'mailto:hematicalmat@gmail.com',
-      external: false,
-    },
-    {
-      label: 'LinkedIn ↗',
-      href: 'https://www.linkedin.com/in/jafeth-huzalhawilla-ekal-7175b9296',
-      external: true,
-    },
-    {
-      label: 'GitHub ↗',
-      href: 'https://github.com/hematicalmat',
-      external: true,
-    },
   ],
 }

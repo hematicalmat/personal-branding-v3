@@ -1,14 +1,12 @@
 import { HERO_DATA } from './data/portfolio'
 import { useBackgroundMusic } from './hooks/useBackgroundMusic'
 import { useMechanicalTick } from './hooks/useMechanicalTick'
-import { IntroSection } from './components/IntroSection'
 import { Hero } from './components/Hero'
+import { ShowcaseFrameSection } from './components/ShowcaseFrameSection'
+import { IntroSection } from './components/IntroSection'
 import { FocusStatement } from './components/FocusStatement'
 import { AboutSection } from './components/AboutSection'
 import { ExpertiseSection } from './components/ExpertiseSection'
-import { ExperienceSection } from './components/ExperienceSection'
-import { ProjectsSection } from './components/ProjectsSection'
-import { SkillsSection } from './components/SkillsSection'
 import { HighlightsSection } from './components/HighlightsSection'
 import { ContactSection } from './components/ContactSection'
 
@@ -31,13 +29,11 @@ export function App() {
           onToggleMusic={toggleMusic}
           tickControls={tickControls}
         />
+        <ShowcaseFrameSection />
         <IntroSection />
         <FocusStatement />
         <AboutSection />
         <ExpertiseSection />
-        <ExperienceSection />
-        <ProjectsSection />
-        <SkillsSection />
         <HighlightsSection />
         <ContactSection />
       </main>

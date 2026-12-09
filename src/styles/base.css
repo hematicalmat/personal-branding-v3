@@ -57,11 +57,13 @@ em {
 }
 
 .shine-target {
-  transition: transform 250ms ease, text-shadow 250ms ease;
+  transition: transform 250ms ease, text-shadow 250ms ease, color 250ms ease;
   transform-origin: center;
 }
 
-.shine-target:hover {
+.shine-target:hover,
+.showcase-section .shine-target:active,
+.intro-section .shine-target:active {
   transform: translateY(-2px) scale(1.01);
   text-shadow:
     0 0 2px #ffffff,

@@ -353,10 +353,10 @@ export function Carousel3D({ items, label = 'Interactive 3D image gallery' }) {
                     />
                   ) : (
                     <div className="carousel3d-placeholder">
-                      <span className="carousel3d-placeholder-cat">
+                      <span className="carousel3d-placeholder-cat shine-target">
                         {item.category}
                       </span>
-                      <span className="carousel3d-placeholder-title">
+                      <span className="carousel3d-placeholder-title shine-target">
                         {item.title}
                       </span>
                     </div>
@@ -384,7 +384,7 @@ export function Carousel3D({ items, label = 'Interactive 3D image gallery' }) {
             aria-label={items[lightboxIndex].title}
           >
             <div className="carousel3d-lightbox-header">
-              <h3 className="carousel3d-lightbox-title">
+              <h3 className="carousel3d-lightbox-title shine-target">
                 {items[lightboxIndex].title}
               </h3>
 
@@ -423,10 +423,10 @@ export function Carousel3D({ items, label = 'Interactive 3D image gallery' }) {
                   />
                 ) : (
                   <div className="carousel3d-placeholder carousel3d-placeholder--large">
-                    <span className="carousel3d-placeholder-cat">
+                    <span className="carousel3d-placeholder-cat shine-target">
                       {items[lightboxIndex].category}
                     </span>
-                    <span className="carousel3d-placeholder-title">
+                    <span className="carousel3d-placeholder-title shine-target">
                       {items[lightboxIndex].title}
                     </span>
                   </div>
